@@ -1,84 +1,27 @@
-<div align="center">
-
 # Arif Kemal Erdönmez
 
-### Quantitative Finance · Python · Financial Data Analysis
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Options+%7C+Yield+Curves+%7C+Factor+Models;Turning+finance+theory+into+working+code;From+IV+surfaces+to+macro+event+studies" alt="Typing SVG" />
-
-
-
-</div>
+Computer Engineering · AI Enthusiast
 
 ---
 
-## About Me
+### Selected Work
 
-I'm **Arif Kemal Erdönmez**, and my work sits at the intersection of **quantitative finance** and **Python development**. I'm interested in how financial markets can be modeled, analyzed, and visualized through code — from options pricing to fixed-income risk to macro event studies.
-
-Most of my projects follow a similar pattern: take a concept from finance theory, implement it from the ground up in Python, and turn it into something interactive and readable — not just a formula on a page.
-
-- 📐 Building quantitative tools around **derivatives, yield curves, and factor models**
-- 📊 Interested in **options market structure** — IV surfaces, GEX, and pricing anomalies
-- 🔬 Enjoy translating academic finance (Fama-French, DV01, Black-Scholes) into working code
-- 🌱 Learning by building — each project is a way to go deeper into a topic
+- [**StockWidget**](https://github.com/ArifKemal/StockWidget) ([Releases](https://github.com/ArifKemal/StockWidget/releases/latest)) — Keyless, always-on-top Windows stock & portfolio widget with interactive charts, SEC EDGAR X-Ray, and multi-currency analytics.
+- [**Options-Surface-Cleaner-and-Interpolator**](https://github.com/ArifKemal/Options-Surface-Cleaner-and-Interpolator) — Implied volatility surface filtering, smoothing, and interpolation.
+- [**Yield-Curve-Deformation-Simulator**](https://github.com/ArifKemal/Yield-Curve-Deformation-Simulator) — Term-structure shifts, twists, butterflies, and fixed-income sensitivity modeling.
 
 ---
 
-## Tech Stack
+### Stack
 
-**Languages & Core**
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![Jupyter](https://img.shields.io/badge/Jupyter-0d1117?style=for-the-badge&logo=jupyter&logoColor=F37626)
-
-**Quant & Data**
-
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=150458)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=013243)
-![SciPy](https://img.shields.io/badge/SciPy-0d1117?style=for-the-badge&logo=scipy&logoColor=8CAAE6)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-0d1117?style=for-the-badge&logo=python&logoColor=white)
-
-**Visualization & Apps**
-
-![Plotly](https://img.shields.io/badge/Plotly-0d1117?style=for-the-badge&logo=plotly&logoColor=3F4F75)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0d1117?style=for-the-badge&logo=python&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![yfinance](https://img.shields.io/badge/yfinance-0d1117?style=for-the-badge&logo=yahoo&logoColor=6001D2)
+`Python` · `NumPy` · `Pandas` · `SciPy` · `Statsmodels` · `Plotly` · `Streamlit` · `Git`
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArifKemal&theme=react-dark&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=c9d1d9&area=true&area_color=58A6FF" />
-
-</div>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArifKemal&theme=react-dark&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=c9d1d9&area=true&area_color=58A6FF" alt="GitHub Activity Graph" />
 
 ---
 
-## Connect
+[LinkedIn](https://www.linkedin.com/in/arif-kemal-erd%C3%B6nmez-8b3055220/) · [X](https://twitter.com/ake1611)
 
-<div align="left">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/arif-kemal-erdönmez-8b3055220/)
-[![Twitter](https://img.shields.io/badge/Twitter-0d1117?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/ake1611)
-[![Instagram](https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/_arifkemall)
-[![HackerRank](https://img.shields.io/badge/HackerRank-0d1117?style=for-the-badge&logo=hackerrank&logoColor=00EA64)](https://www.hackerrank.com/arif162003)
-
-</div>
-
----
-
-<div align="center">
-<sub>Markets are noisy. Models help.</sub>
-</div>
+<sub>*Markets are noisy. Models help.*</sub>
